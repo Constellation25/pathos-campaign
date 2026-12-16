@@ -1,0 +1,11 @@
+{
+  "node": "pathos-campaign",
+  "repo": "Constellation25/pathos-campaign",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/pathos-campaign_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 24,
+  "ts": "2026-12-16T12:58:17Z"
+}

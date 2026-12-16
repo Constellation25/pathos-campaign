@@ -1,0 +1,19 @@
+{
+  "service": "pathos-campaign",
+  "repo": "Constellation25/pathos-campaign",
+  "license": "Apache-2.0",
+  "visibility": "public",
+  "fork_dependent": false,
+  "upstream_repo": null,
+  "original_developer": "Kre8tive Holdings",
+  "vertical_layer": "LAYER_2_DOMAIN_ENGINES",
+  "schema_role": "Backend compute, FastAPI microservice & sovereign engine.",
+  "chained_entrypoint": "entrypoint_chain.sh",
+  "obsidian_webview": "https://github.io?node=pathos-campaign&repo=Constellation25/pathos-campaign",
+  "system_graph_webview": "https://github.io?node=pathos-campaign&repo=Constellation25/pathos-campaign",
+  "stack": {
+    "Python": 12,
+    "HTML": 1
+  },
+  "updated_at": "2026-12-16T12:58:17Z"
+}
